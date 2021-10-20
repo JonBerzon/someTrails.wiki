@@ -1,3 +1,3 @@
 ## SomeTrails Design Docs
 + [MVP List](https://github.com/JonBerzon/someTrails/wiki/MVP's)
-+ [Schema]()
++ [Schema](https://github.com/JonBerzon/someTrails/wiki/Schema)
