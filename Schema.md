@@ -26,7 +26,7 @@
 | `park_type`            | string    | not null              |
 | `country`              | string    | not null              |
 
-*location_coordinates will store latitude and longitude for a map api to display*
++ *location_coordinates will store latitude and longitude for a map api to display*
 
 ## `hikes`
 
