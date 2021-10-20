@@ -17,12 +17,12 @@ SomeTrails is a clone of All Trails, a fitness and travel website used to view a
 - Can click buttons to get directions through google maps or print out directions.
 - Maybe current weather functionality.
 
-5. Users can leave Reviews/Ratings/Photos (2 days)
+## 5. Users can leave Reviews/Ratings/Photos (2 days)
 - Users will be able to leave reviews, photos, and ratings on specific hikes.
 - This will use CRUD design to either show, create, or delete the reviews.
 
-6. Search bar/map functionality
+## 6. Search bar/map functionality
 - Able to search for hikes or parks by name.
 - Able to click on map for specific hikes.
 
-7. Production README (.5 days)
+## 7. Production README (.5 days)
