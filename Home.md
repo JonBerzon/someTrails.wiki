@@ -1,2 +1,2 @@
 ## SomeTrails Design Docs
-+ [MVP List]
++ [MVP List] https://github.com/JonBerzon/someTrails/wiki/MVP's
