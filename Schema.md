@@ -29,4 +29,20 @@
 + *location_coordinates will store latitude and longitude for a map api to display*
 
 ## `hikes`
+| `column name`          | date type | details                        |
+|------------------------|-----------|--------------------------------|
+| `id`                   | integer   | not null, primary key          |
+| `park_id`              | integer   | not null, indexed, foreign key |
+| `location_coordinates` | string    | not null                       |
+| `descriptors`          | array?    | not null                       |
+| `description`          | text      | not null                       |
+| `length`               | integer   | not null                       |
+| `elevation_gain`       | integer   | not null                       |
+| `route_type`           | string    | not null                       |
+| `country`              | string    | not null                       |
+| `state`                | string    | not null                       |
+| `created_at`           | datetime  | not null                       |
+| `updated_at`           | datetime  | not null                       |
+
++ index on `park_id`
 
