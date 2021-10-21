@@ -45,4 +45,21 @@
 | `updated_at`           | datetime  | not null                       |
 
 + index on `park_id`
++ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the hike*
+
+## `photos`
+| column name | date type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `park_id`   | integer   | not null, indexed, foreign key |
+| `hike_id`   | integer   | not null, indexed, foreign key |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `url?`      | string    | not null                       |
+
++ index on `park_id`
++ index on `hike_id`
++ index on `user_id`
++ *I think it was mentioned that images won't be stored in the database, but putting a placeholder there for now*
+
+
 
