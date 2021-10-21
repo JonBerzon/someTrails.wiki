@@ -76,7 +76,7 @@
 
 + index on `user_id`
 + index on `hike_id`
-+ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the hike*
++ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the reviews*
 
 
 
