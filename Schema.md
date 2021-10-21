@@ -29,7 +29,7 @@
 + *location_coordinates will store latitude and longitude for a map api to display*
 
 ## `hikes`
-| `column name`          | date type | details                        |
+| column name          | date type | details                        |
 |------------------------|-----------|--------------------------------|
 | `id`                   | integer   | not null, primary key          |
 | `park_id`              | integer   | not null, indexed, foreign key |
@@ -60,6 +60,25 @@
 + index on `hike_id`
 + index on `user_id`
 + *I think it was mentioned that images won't be stored in the database, but putting a placeholder there for now*
+
+## `reviews`
+|  column name | data type |             details            |
+|:------------:|:---------:|:------------------------------:|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `hike_id`    | integer   | not null, indexed, foreign key |
+| `rating`     | integer   | not null                       |
+| `review`     | text      | not null                       |
+| `descriptor` | array?    |                                |
+| `hike_date`  | date      | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ index on `user_id`
++ index on `hike_id`
++ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the hike*
+
+
 
 
 
