@@ -1,6 +1,7 @@
-`{
-   entities: {
-       parks: {
+`
+{
+entities: {
+ parks: {
           1: {
              id: 1
              park_name: "Rocky Mountain National Park"
@@ -22,9 +23,7 @@
              country: "United States of America"
           }
       }
-
-
-
+}
 `
 
 
