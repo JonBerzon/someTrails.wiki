@@ -1,2 +1,2 @@
 ## Landing Page
-+ `GET / StaticPagesController#root
++ `GET / StaticPagesController#root`
