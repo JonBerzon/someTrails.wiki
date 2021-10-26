@@ -22,8 +22,19 @@
 - `/hikes/:hikeId`
     - `PhotoHeader`
     - `HikeNavBar`
+        - `Photos`
+        - `Directions`
+        - `PrintMap`
+        - `Share`
     - `Descriptors`
     - `ParkInfo`
     - `WeatherNav`
     - `Reviews`
         - `WriteReview`
+- `/hikes/:hikeId/photos/
+    - `photoCollage`
+    - `reviewBar`
+- `/users/:userId`
+    - `Bio`
+    - `Reviews`
+    - `Photos`
