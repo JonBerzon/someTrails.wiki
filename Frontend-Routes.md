@@ -1,6 +1,16 @@
 ## Root Component
 - Root
     - App
-        - Header
+        - `Header`
         - [main component]
-        - footer
+        - `Footer`
+## Main Component
+- `/`
+    - `SignUp`
+    - `LogIn`
+    - `LandingPage`
+    - `SearchBar`
+- `/login`
+    - `LoginForm`
+- `/signup`
+    - `SignUpForm`
