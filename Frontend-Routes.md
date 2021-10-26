@@ -14,3 +14,16 @@
     - `LoginForm`
 - `/signup`
     - `SignUpForm`
+- `/parks/:parkId`
+    - `PhotoNav`
+    - `ParkInfo`
+    - `MapApi`
+    - `TopTrails`
+- `/hikes/:hikeId`
+    - `PhotoHeader`
+    - `HikeNavBar`
+    - `Descriptors`
+    - `ParkInfo`
+    - `WeatherNav`
+    - `Reviews`
+        -`WriteReview`
