@@ -1,6 +1,6 @@
 ## Root Component
 + Root
-- App
--- Header
+    +App
+    +Header
 -- [main component]
 -- footer
