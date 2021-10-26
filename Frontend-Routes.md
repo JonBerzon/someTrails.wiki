@@ -26,4 +26,4 @@
     - `ParkInfo`
     - `WeatherNav`
     - `Reviews`
-        -`WriteReview`
+        - `WriteReview`
