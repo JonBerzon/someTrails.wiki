@@ -31,7 +31,7 @@
     - `WeatherNav`
     - `Reviews`
         - `WriteReview`
-- `/hikes/:hikeId/photos/
+- `/hikes/:hikeId/photos/`
     - `photoCollage`
     - `reviewBar`
 - `/users/:userId`
