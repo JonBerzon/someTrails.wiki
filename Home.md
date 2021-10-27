@@ -6,7 +6,7 @@ SomeTrails is a clone of the website AllTrails - a fitness and travel website us
 + [Schema](https://github.com/JonBerzon/someTrails/wiki/Schema)
 + [Sample State](https://github.com/JonBerzon/someTrails/wiki/Sample-State)
 + [Backend Routes](https://github.com/JonBerzon/someTrails/wiki/Backend-Routes)
-+ [Frontend Routes]()
++ [Frontend Routes](https://github.com/JonBerzon/someTrails/wiki/Frontend-Routes)
 
 
 
