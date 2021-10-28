@@ -26,6 +26,8 @@
 | `contact`              | string    | not null              |
 | `park_type`            | string    | not null              |
 | `country`              | string    | not null              |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 
 ## `hikes`
@@ -53,6 +55,8 @@
 | `park_id`   | integer   | not null, indexed, foreign key |
 | `hike_id`   | integer   | not null, indexed, foreign key |
 | `user_id`   | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 + index on `park_id`
 + index on `hike_id`
@@ -79,6 +83,8 @@
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null              |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `hike_descriptors`
 | column name   | date type | details               |
@@ -86,6 +92,9 @@
 | `id`            | integer   | not null, primary key |
 | `hike_id`       | integer   | not null, foreign key |
 | `descriptor_id` | integer   | not null, foreign key |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
 + index on `hike_id`
 + index on `descriptor_id`
  
