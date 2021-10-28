@@ -34,7 +34,6 @@
 | `id`                   | integer   | not null, primary key          |
 | `park_id`              | integer   | not null, indexed, foreign key |
 | `location_coordinates` | string    | not null                       |
-| `descriptors`          | array?    | not null                       |
 | `description`          | text      | not null                       |
 | `length`               | integer   | not null                       |
 | `elevation_gain`       | integer   | not null                       |
@@ -45,7 +44,6 @@
 | `updated_at`           | datetime  | not null                       |
 
 + index on `park_id`
-+ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the hike*
 
 ## `photos`
 | column name | date type | details                        |
@@ -54,12 +52,12 @@
 | `park_id`   | integer   | not null, indexed, foreign key |
 | `hike_id`   | integer   | not null, indexed, foreign key |
 | `user_id`   | integer   | not null, indexed, foreign key |
-| `url?`      | string    | not null                       |
+| `url`      | string    | not null                       |
 
 + index on `park_id`
 + index on `hike_id`
 + index on `user_id`
-+ *I think it was mentioned that images won't be stored in the database, but putting a placeholder there for now*
+
 
 ## `reviews`
 |  column name | data type |             details            |
@@ -69,14 +67,29 @@
 | `hike_id`    | integer   | not null, indexed, foreign key |
 | `rating`     | integer   | not null                       |
 | `review`     | text      | not null                       |
-| `descriptor` | array?    |                                |
 | `hike_date`  | date      | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 + index on `user_id`
 + index on `hike_id`
-+ *not sure if you can do arrays in SQL? Might have to use a joins/bridge table to link descriptors to the reviews*
+
+## `descriptors`
+| column name | date type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+
+## `hike_descriptors`
+| column name   | date type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| hike_id       | integer   | not null, foreign key |
+| descriptor_id | integer   | not null, foreign key |
++ index on `hike_id`
++ index on `descriptor_id`
+ 
+
 
 
 
