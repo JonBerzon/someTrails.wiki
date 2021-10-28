@@ -31,7 +31,7 @@
                 park_id: 1
                 name: "Emerald Lake Trail"
                 location_coordinates: "25N 34E"
-                descriptors: [hike, rocky, mountain, steep] *ASK EVAN ABOUT THIS*
+                descriptors: [hike, rocky, mountain, steep]
                 description: "Emerald Lake Trail is a 3.2 mile heavily trafficked out and back trail located near Estes Park, Colorado that features a lake and is rated as moderate. The trail is primarily used for hiking and snowshoeing and is best used from June until October."
                 length: 3.2
                 elevation gain: 700
