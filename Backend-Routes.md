@@ -13,7 +13,7 @@
 + `DELETE /api/session` - logs user out
 
 ## `hikes`
-+ `GET /api/parks/:id/hikes - gets all hikes from a specific park *TALK ABOUT THIS WITH EVAN*
++ `GET /api/parks/:id/hikes` - gets all hikes from a specific park *TALK ABOUT THIS WITH EVAN*
 + `GET /api/hikes/:id` - gets info on a specific hike
 
 ## `parks`
