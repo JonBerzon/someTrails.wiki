@@ -19,21 +19,22 @@
 |:----------------------|:---------|:---------------------|
 | `id`                   | integer   | not null, primary key |
 | `park_name`            | string    | not null              |
-| `location_coordinates` | string    | not null              |
+| `latitude` | integer    | not null                       |
+| `longitude` | integer    | not null                       |
 | `description`          | text      | not null              |
 | `acreage`              | integer   | not null              |
 | `contact`              | string    | not null              |
 | `park_type`            | string    | not null              |
 | `country`              | string    | not null              |
 
-+ *location_coordinates will store latitude and longitude for a map api to display*
 
 ## `hikes`
 | column name          | date type | details                        |
 |------------------------|-----------|--------------------------------|
 | `id`                   | integer   | not null, primary key          |
 | `park_id`              | integer   | not null, indexed, foreign key |
-| `location_coordinates` | string    | not null                       |
+| `latitude` | integer    | not null                       |
+| `longitude` | integer    | not null                       |
 | `description`          | text      | not null                       |
 | `length`               | integer   | not null                       |
 | `elevation_gain`       | integer   | not null                       |
@@ -52,7 +53,6 @@
 | `park_id`   | integer   | not null, indexed, foreign key |
 | `hike_id`   | integer   | not null, indexed, foreign key |
 | `user_id`   | integer   | not null, indexed, foreign key |
-| `url`      | string    | not null                       |
 
 + index on `park_id`
 + index on `hike_id`
