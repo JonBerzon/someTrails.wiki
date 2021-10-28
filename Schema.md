@@ -77,15 +77,15 @@
 ## `descriptors`
 | column name | date type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null              |
 
 ## `hike_descriptors`
 | column name   | date type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| hike_id       | integer   | not null, foreign key |
-| descriptor_id | integer   | not null, foreign key |
+| `id`            | integer   | not null, primary key |
+| `hike_id`       | integer   | not null, foreign key |
+| `descriptor_id` | integer   | not null, foreign key |
 + index on `hike_id`
 + index on `descriptor_id`
  
