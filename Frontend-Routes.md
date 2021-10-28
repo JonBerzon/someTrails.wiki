@@ -1,19 +1,28 @@
-## Root Component
+## Organization for Frontend Components:
 - Root
     - App
         - `Header`
         - [main component]
         - `Footer`
-## Main Component
+## If not logged in:
+- `/login`
+    - `LoginForm`
+- `/signup`
+    - `SignUpForm`
+
+## If logged in:
+- `/users/:userId`
+    - `Bio`
+    - `Reviews`
+    - `Photos`
+
+## Either:
 - `/`
     - `SignUp`
     - `LogIn`
     - `LandingPage`
     - `SearchBar`
-- `/login`
-    - `LoginForm`
-- `/signup`
-    - `SignUpForm`
+
 - `/parks/:parkId`
     - `PhotoNav`
     - `ParkInfo`
@@ -34,7 +43,3 @@
 - `/hikes/:hikeId/photos/`
     - `photoCollage`
     - `reviewBar`
-- `/users/:userId`
-    - `Bio`
-    - `Reviews`
-    - `Photos`
