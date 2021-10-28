@@ -1,4 +1,4 @@
-#HTML Endpoint
+# HTML Endpoint
 + `Get / StaticPagesController#root`
 
 # API Endpoints
