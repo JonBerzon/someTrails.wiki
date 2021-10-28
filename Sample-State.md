@@ -11,6 +11,7 @@
                 contact: 123-456-7890
                 park_type: "National Park"
                 country: "United States of America"
+                hike_ids: [1,4,6]
             },
             2: {
                 id: 2
@@ -21,6 +22,7 @@
                 contact: 987-654-3210
                 park_type: "National Park"
                 country: "USA"
+                hike_ids: [2,3,5]
             }
         },
         hikes:{
